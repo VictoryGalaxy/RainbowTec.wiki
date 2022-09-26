@@ -1,0 +1,3 @@
+Welcome to the RainbowTec wiki!
+
+A landing page RainbowTec foi criado para inspiração de futuros projetos sociais, onde possamos nos desenvolver e disponibilizar ajuda na área educacional, onde possamos mudar ou diminuir a desigualdade social e económica... 
